@@ -43,6 +43,7 @@ They keep upstream's headers and differ from upstream only in that:
   - Tests of what isn't copied (`InlineArray`'s conformance, dashing, trimming, rounding corners and `PathProjector`)
     are removed. `IntersectionTests` guards its BezierKit checks as above, and `StrokeTests` and `WindingTests` guard
     their CoreGraphics checks with `canImport(CoreGraphics)`, so the tests also run on Linux, Windows and Android.
+  - `SVGOutput` writes its pictures without `.atomic`, which WASI doesn't have, so the tests also build for Wasm.
 
 To change the patch, edit the copies, then write it again:
 

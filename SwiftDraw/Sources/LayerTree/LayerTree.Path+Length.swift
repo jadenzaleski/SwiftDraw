@@ -34,6 +34,8 @@ import Darwin
 import Android
 #elseif canImport(ucrt)
 import ucrt
+#elseif canImport(WASILibc)
+import WASILibc
 #else
 import Glibc
 #endif
